@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Caveat";
+   src: url("../public/CaveatBrush-Regular.ttf")format("truetype");
+}
+
+@theme {
+  --font-caveat: "Caveat", cursive;
+}
+
+/* CSS GLOBAL */
+h1 {
+  @apply uppercase text-2xl md:text-5xl font-bold mb-6;
+}
+
+h2 {
+  @apply font-bold uppercase text-3xl mb-5 mt-15 font-caveat;
+}
+
+h3 {
+  @apply font-bold
+}
+
+/** STYLE PAR SECTION **/
+
+#concept ul li {
+	@apply text-center lg:text-left lg:flex items-center mb-10;
+	&:nth-of-type(even) {
+		@apply flex-row-reverse;
+	}
+	img {
+		@apply w-[200px] aspect-square object-cover mx-auto rounded-full mb-5 lg:mb-0 lg:mx-24;
+	}
+}
+
+
+
+/** COMPOSANT ***/
+
+.container { 
+  @apply container mx-auto px-5;
+}
+
+.btn-link {
+  @apply inline-block w-fit bg-emerald-500 p-2 rounded-full text-white mt-4 
+         transition-transform duration-300 ease-in-out hover:scale-105 hover:bg-emerald-600;
+}
+
+
+.card {
+	@apply shadow-lg border-t-2 border-emerald-400 rounded-xl p-5;
+	img {
+		@apply mx-auto;
+	}
+	h3 {
+		@apply my-3 text-center;
+	}
+  p {
+    @apply text-center;
+  }
+}
